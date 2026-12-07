@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Co-Working Space Tri Lomba Juang</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top px-4 shadow">
+      <a class="navbar-brand" href="#">
+        <img src="logo.png" alt="Logo" height="40" />
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navMenu"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+     <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="../Dashboard_Panel_Admin/Panel.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="../About_Admin/index.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="../Buku_Tamu_dan_Reservasi_Panel_Admin/index.html">Manajemen Rerservasi dan Buku Tamu</a></li>
+      <li class="nav-item"><a class="nav-link" href="../Komunitas_Panel_Admin/index.html">Manajemen Komunitas dan UMKM</a></li>
+        <li class="nav-item"><a class="nav-link" href="../Berita_Admin/index.html">Berita</a></li>
+
+        <!-- Galeri Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="galeriDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Galeri
+          </a>
+          <ul class="dropdown-menu custom-dropdown" aria-labelledby="galeriDropdown">
+            <li><a class="dropdown-item" href="../Galeri_Admin/all_admin.html">ALL</a></li>
+            <li><a class="dropdown-item" href="../Galeri_Admin/foto_admin.html">Foto</a></li>
+            <li><a class="dropdown-item" href="../Galeri_Admin/video_admin.html">Video</a></li>
+          </ul>
+        </li>
+
+
+        <!-- login-->
+         <li class="nav-item">
+      <a class="nav-link" href="http://localhost/Co-Workingspace/Login/login.php">Login</a>
+    </li>
+    </div>
+  </nav>
+    <!-- Hero Carousel Section -->
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div
+            class="hero d-flex align-items-end justify-content-start"
+            style="background-image: url('background.jpeg')"
+          >
+            <div class="container caption-box text-white mb-3 ms-3">
+              <h2 class="fw-bold">
+                CO-Working Space Tri Lomba Juang<br />Mugas Semarang
+              </h2>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div
+            class="hero d-flex align-items-end justify-content-start"
+            style="background-image: url('background2.jpeg')"
+          >
+            <div class="container caption-box text-white mb-3 ms-3">
+              <h2 class="fw-bold">
+                CO-Working Space Tri Lomba Juang<br />Mugas Semarang
+              </h2>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div
+            class="hero d-flex align-items-end justify-content-start"
+            style="background-image: url('background3.jpeg')"
+          >
+            <div class="container caption-box text-white mb-3 ms-3">
+              <h2 class="fw-bold">
+                CO-Working Space Tri Lomba Juang<br />Mugas Semarang
+              </h2>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="running-text">
+  <div class="scroll-text">
+    🔥 Welcome to Working Space Tri Lomba Juang Mugas Semarang 🔥
+  </div>
+</div>
+
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#heroCarousel"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#heroCarousel"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <div class="pt-24 pb-12 bg-white text-center">
+      <h1 class="text-3xl font-bold uppercase">Galeri Video</h1>
+    </div>
+
+    <div
+      class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6"
+    >
+      <!-- Video -->
+      <div class="rounded overflow-hidden shadow-lg bg-white">
+        <video class="w-full h-48 object-cover" controls>
+          <source src="video-sample.mp4" type="video/mp4" />
+        </video>
+        <div class="p-4">
+          <h3 class="text-lg font-semibold">Video Kegiatan</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

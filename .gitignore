@@ -1,0 +1,31 @@
+# Environment dan kredensial
+.env
+.env.*
+!.env.example
+
+# File sementara
+*.log
+*.tmp
+*.bak
+*.old
+
+# Arsip cadangan
+*.zip
+*.rar
+*.7z
+
+# Folder dependency
+/vendor/
+/node_modules/
+
+# File sistem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# File upload pengguna
+**/uploads/* 

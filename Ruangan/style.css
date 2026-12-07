@@ -1,0 +1,154 @@
+.room-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.room-box {
+  display: flex;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  flex-wrap: wrap;
+}
+
+.room-image {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: cover;
+}
+
+.room-info {
+  flex: 1;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.room-info h3 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .room-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .room-image {
+    width: 100%;
+  }
+
+  .room-info {
+    padding: 15px;
+  }
+}
+
+/* Hero Section */
+.hero {
+  background-image: url('background.jpeg'); /* Ganti sesuai gambar hero */
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  display: fixed;
+  align-items: center;
+  color: white;
+  position: relative;
+}
+
+.caption-box {
+  background-color: rgba(0, 0, 0, 0.409);
+  padding: 10px 20px;
+  border-radius: 8px;
+  max-width: fit-content; /* Menyesuaikan lebar dengan ukuran teks */
+  display: inline-block; /* Agar box mengikuti ukuran teks */
+}
+
+.navbar {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(5px);
+}
+
+.hero .container {
+  background-color: rgba(0, 0, 0, 0.313);
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.hero h2 {
+  font-size: 200%;
+  text-align: left;
+}
+
+/* Optional Card Customizations */
+.card-title {
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 0.95rem;
+}
+.running-text {
+  width: 100%;
+  overflow: hidden;
+  background-color: #212529; /* Tetap gelap agar pastel terlihat */
+  height: 80px;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+}
+
+.scroll-text {
+  display: inline-block;
+  animation: scroll-left 15s linear infinite, glow 2.5s ease-in-out infinite alternate;
+  font-weight: bold;
+  font-size: 4.0rem;
+  white-space: nowrap;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+/* Animasi teks berjalan */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Glow dengan warna pastel segar */
+@keyframes glow {
+  0% {
+    text-shadow:
+      0 0 5px #e80000,  /* biru pastel */
+      0 0 8px #e74df2,  /* orange pastel */
+      0 0 10px #eb3339; /* pink pastel */
+  }
+  100% {
+    text-shadow:
+      0 0 6px #72b8f5,  /* biru langit */
+      0 0 10px #8cf976, /* hijau muda */
+      0 0 12px #f0bf84; /* kuning muda */
+  }
+}

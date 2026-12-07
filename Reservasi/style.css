@@ -1,0 +1,149 @@
+body {
+  font-family: sans-serif;
+  background: #f9f9f9;
+}
+
+select, input, button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  background-color: #5a1fe0;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.container {
+  pandding: 20px
+  max-width: 600px;
+  margin: auto;
+}
+
+.room-images {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  gap: 10px;
+}
+
+.room-images div {
+  flex: 1;
+  text-align: center;
+}
+
+.room-images img {
+  width: 100%;
+  max-width: 280px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#reservationForm {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.hidden {
+  display: none;
+}
+
+.note {
+  font-size: 12px;
+  color: gray;
+  margin-top: 10px;
+}
+
+/* Hero Section */
+.hero {
+  height: 450px;
+  width: 100vw;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  margin-left: calc(-1 * ((100vw - 100%) / 2));
+}
+
+.caption-box {
+  background-color: rgba(0, 0, 0, 0.53);
+  padding: 15px 25px;
+  border-radius: 8px;
+  margin-left: 20px;
+}
+
+.hero h2 {
+  font-size: 200%;
+  text-align: left;
+}
+
+.navbar {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(5px);
+}
+.hero .container {
+  background-color: rgba(0, 0, 0, 0.313);
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.hero h2 {
+  font-size: 200%;
+  text-align: left;
+}
+
+/* Optional Card Customizations */
+.card-title {
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 0.95rem;
+}
+.small-video {
+  width: 320px;
+  height: 180px;
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #bbb;
+}
+.running-text {
+      width: 100%;
+      overflow: hidden;
+      background-color: #212529;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      padding-left: 10px;
+    }
+
+    .scroll-text {
+      display: inline-block;
+      animation: scroll-left 15s linear infinite, glow 2.5s ease-in-out infinite alternate;
+      font-weight: bold;
+      font-size: 4.0rem;
+      white-space: nowrap;
+      letter-spacing: 1px;
+      color: #ffffff;
+    }
+
+    @keyframes scroll-left {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    @keyframes glow {
+      0% {
+        text-shadow: 0 0 5px #e80000, 0 0 8px #ea61f4, 0 0 10px #ffb6b9;
+      }
+      100% {
+        text-shadow: 0 0 6px #bde0fe, 0 0 10px #caffbf, 0 0 12px #ffd6a5;
+      }
+    }

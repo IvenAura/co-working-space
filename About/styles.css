@@ -85,4 +85,49 @@
       font-size: 1.5rem;
     }
   }
-  
+
+  .running-text {
+  width: 100%;
+  overflow: hidden;
+  background-color: #212529; /* Tetap gelap agar pastel terlihat */
+  height: 80px;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+}
+
+.scroll-text {
+  display: inline-block;
+  animation: scroll-left 15s linear infinite, glow 2.5s ease-in-out infinite alternate;
+  font-weight: bold;
+  font-size: 4.0rem;
+  white-space: nowrap;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+/* Animasi teks berjalan */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Glow dengan warna pastel segar */
+@keyframes glow {
+  0% {
+    text-shadow:
+      0 0 5px #e80000,  /* biru pastel */
+      0 0 8px #e74df2,  /* orange pastel */
+      0 0 10px #eb3339; /* pink pastel */
+  }
+  100% {
+    text-shadow:
+      0 0 6px #72b8f5,  /* biru langit */
+      0 0 10px #8cf976, /* hijau muda */
+      0 0 12px #f0bf84; /* kuning muda */
+  }
+}

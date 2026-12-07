@@ -1,1 +1,323 @@
-<!DOCTYPE html><html><head><title>Buku_Tamu_dan_Reservasi_Panel_Admin</title></head><body><h1>Buku_Tamu_dan_Reservasi_Panel_Admin</h1></body></html> 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Buku Tamu dan Reservasi</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-size: cover;
+      background-position: center;
+      height: 450px;
+      display: flex; /* FIXED */
+      align-items: center;
+      color: white;
+      position: relative;
+    }
+
+    .caption-box {
+      background-color: rgba(0, 0, 0, 0.409);
+      padding: 10px 20px;
+      border-radius: 8px;
+      max-width: fit-content;
+      display: inline-block;
+    }
+
+    .navbar {
+      background-color: rgba(0, 0, 0, 0.6) !important;
+      backdrop-filter: blur(5px);
+    }
+
+    .hero .container {
+      background-color: rgba(0, 0, 0, 0.313);
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+    .hero h2 {
+      font-size: 200%;
+      text-align: left;
+    }
+
+    .card-title {
+      font-weight: bold;
+    }
+
+    .card-text {
+      font-size: 0.95rem;
+    }
+
+    .running-text {
+      width: 100%;
+      overflow: hidden;
+      background-color: #212529;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      padding-left: 10px;
+    }
+
+    .scroll-text {
+      display: inline-block;
+      animation: scroll-left 15s linear infinite, glow 2.5s ease-in-out infinite alternate;
+      font-weight: bold;
+      font-size: 4.0rem;
+      white-space: nowrap;
+      letter-spacing: 1px;
+      color: #ffffff;
+    }
+
+    @keyframes scroll-left {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    @keyframes glow {
+      0% {
+        text-shadow: 0 0 5px #e80000, 0 0 8px #ea61f4, 0 0 10px #ffb6b9;
+      }
+      100% {
+        text-shadow: 0 0 6px #bde0fe, 0 0 10px #caffbf, 0 0 12px #ffd6a5;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top px-4 shadow">
+  <a class="navbar-brand" href="#"><img src="logo.png" alt="Logo" height="40" /></a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navMenu">
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="../Dashboard_Panel_Admin/Panel.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="../About_Admin/index.html">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="../Buku_Tamu_dan_Reservasi_Panel_Admin/index.html">Manajemen Rerservasi dan Buku Tamu</a></li>
+      <li class="nav-item"><a class="nav-link" href="../Komunitas_Panel_Admin/index.html">Manajemen Komunitas dan UMKM</a></li>
+      <li class="nav-item"><a class="nav-link" href="../Berita_Admin/index.html">Berita</a></li>
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="galeriDropdown" role="button" data-bs-toggle="dropdown">
+          Galeri
+        </a>
+        <ul class="dropdown-menu custom-dropdown" aria-labelledby="galeriDropdown">
+          <li><a class="dropdown-item" href="../Galeri_Admin/all_admin.html">ALL</a></li>
+          <li><a class="dropdown-item" href="../Galeri_Admin/foto_admin.html">Foto</a></li>
+          <li><a class="dropdown-item" href="../Galeri_Admin/video_admin.html">Video</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a class="nav-link" href="http://localhost/Co-Workingspace/Login/login.php">Login</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero Carousel -->
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div class="hero d-flex align-items-end justify-content-start" style="background-image: url('background.jpeg');">
+        <div class="container caption-box text-white mb-3 ms-3">
+          <h2 class="fw-bold">CO-Working Space Tri Lomba Juang<br />Mugas Semarang</h2>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="hero d-flex align-items-end justify-content-start" style="background-image: url('background2.jpeg');">
+        <div class="container caption-box text-white mb-3 ms-3">
+          <h2 class="fw-bold">CO-Working Space Tri Lomba Juang<br />Mugas Semarang</h2>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="hero d-flex align-items-end justify-content-start" style="background-image: url('background3.jpeg');">
+        <div class="container caption-box text-white mb-3 ms-3">
+          <h2 class="fw-bold">CO-Working Space Tri Lomba Juang<br />Mugas Semarang</h2>
+        </div>
+      </div>
+    </div>
+     <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  </div>
+</div>
+
+<div class="running-text">
+  <div class="scroll-text">
+    🔥 Welcome to Working Space Tri Lomba Juang Mugas Semarang 🔥
+  </div>
+</div>
+
+<!-- Buku Tamu dan Reservasi -->
+<div class="container mt-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h3>Buku Tamu dan Reservasi</h3>
+  </div>
+
+  <div class="row mb-3">
+    <div class="col-md-3">
+      <input type="date" id="filterTanggal" class="form-control">
+    </div>
+    <div class="col-md-3">
+      <select id="filterRuangan" class="form-select">
+        <option value="">Semua Ruangan</option>
+        <option value="Meeting room">Meeting room</option>
+        <option value="Ruang UMKM">Ruang UMKM</option>
+      </select>
+    </div>
+    <div class="col-md-2">
+      <button class="btn btn-secondary w-100" onclick="filterData()">Filter</button>
+    </div>
+  </div>
+
+  <table class="table table-bordered table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th>Komunitas</th>
+        <th>Nama Ketua</th>
+        <th>Ruangan</th>
+        <th>Keperluan</th>
+        <th>Waktu Datang</th>
+        <th>Waktu Selesai</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="tabelReservasi"></tbody>
+  </table>
+</div>
+
+<!-- Modal Edit -->
+<div class="modal fade" id="editModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Edit Reservasi</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form id="editForm">
+          <input type="hidden" id="editId">
+          <input type="text" id="editKomunitas" class="form-control mb-2" placeholder="Komunitas" required>
+          <input type="text" id="editKetua" class="form-control mb-2" placeholder="Nama Ketua" required>
+          <input type="text" id="editRuangan" class="form-control mb-2" placeholder="Ruangan" required>
+          <input type="text" id="editKeperluan" class="form-control mb-2" placeholder="Keperluan" required>
+          <input type="date" id="editDatang" class="form-control mb-2" required>
+          <input type="date" id="editSelesai" class="form-control mb-2" required>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+        <button class="btn btn-primary" onclick="submitEdit()">Simpan</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+let allData = [];
+
+function fetchData() {
+  fetch('get_reservasi.php')
+    .then(res => res.json())
+    .then(data => {
+      allData = data;
+      renderTable(data);
+    });
+}
+
+function renderTable(data) {
+  const tbody = document.getElementById('tabelReservasi');
+  tbody.innerHTML = data.map(item => `
+    <tr>
+      <td>${item.komunitas}</td>
+      <td>${item.ketua}</td>
+      <td>${item.ruangan}</td>
+      <td>${item.keperluan}</td>
+      <td>${item.waktu_datang}</td>
+      <td>${item.waktu_selesai}</td>
+      <td>
+        <button class="btn btn-sm btn-warning" onclick='openEdit(${JSON.stringify(item)})'><i class="fas fa-edit"></i></button>
+        <button class="btn btn-sm btn-danger" onclick="deleteData(${item.id})"><i class="fas fa-trash"></i></button>
+      </td>
+    </tr>
+  `).join('');
+}
+
+function filterData() {
+  const tanggal = document.getElementById('filterTanggal').value;
+  const ruangan = document.getElementById('filterRuangan').value;
+  const filtered = allData.filter(item =>
+    (tanggal === "" || item.waktu_datang === tanggal) &&
+    (ruangan === "" || item.ruangan === ruangan)
+  );
+  renderTable(filtered);
+}
+
+function openEdit(item) {
+  document.getElementById("editId").value = item.id;
+  document.getElementById("editKomunitas").value = item.komunitas;
+  document.getElementById("editKetua").value = item.ketua;
+  document.getElementById("editRuangan").value = item.ruangan;
+  document.getElementById("editKeperluan").value = item.keperluan;
+  document.getElementById("editDatang").value = item.waktu_datang;
+  document.getElementById("editSelesai").value = item.waktu_selesai;
+
+  new bootstrap.Modal(document.getElementById('editModal')).show();
+}
+
+function submitEdit() {
+  const data = {
+    id: document.getElementById("editId").value,
+    komunitas: document.getElementById("editKomunitas").value,
+    ketua: document.getElementById("editKetua").value,
+    ruangan: document.getElementById("editRuangan").value,
+    keperluan: document.getElementById("editKeperluan").value,
+    waktu_datang: document.getElementById("editDatang").value,
+    waktu_selesai: document.getElementById("editSelesai").value
+  };
+
+  fetch("update_reservasi.php", {
+    method: "POST",
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify(data)
+  }).then(res => res.json()).then(() => {
+    bootstrap.Modal.getInstance(document.getElementById('editModal')).hide();
+    fetchData();
+  });
+}
+
+function deleteData(id) {
+  if (!confirm("Yakin ingin menghapus data ini?")) return;
+
+  const form = new FormData();
+  form.append("id", id);
+
+  fetch("delete_reservasi.php", {
+    method: "POST",
+    body: form
+  }).then(res => res.json()).then(() => {
+    fetchData();
+  });
+}
+
+
+fetchData();
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+   body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar {
+      background-color: rgba(0, 0, 0, 0.6) !important;
+      backdrop-filter: blur(5px);
+      z-index: 1000;
+    }
+
+    .navbar .nav-link {
+      color: white !important;
+      font-weight: bold;
+    }
+
+    .navbar .dropdown-menu {
+      background-color: rgba(255, 255, 255, 0.95);
+    }
+
+    .navbar .dropdown-item:hover {
+      background-color: #f0f0f0;
+    }
+
+ /* Hero Section */
+.hero {
+  background-image: url('background.jpeg'); /* Ganti sesuai gambar hero */
+  background-size: cover;
+  background-position: center;
+  height: 450px;
+  display: fixed;
+  align-items: center;
+  color: white;
+  position: relative;
+}
+
+.caption-box {
+  background-color: rgba(0, 0, 0, 0.409);
+  padding: 10px 20px;
+  border-radius: 8px;
+  max-width: fit-content; /* Menyesuaikan lebar dengan ukuran teks */
+  display: inline-block; /* Agar box mengikuti ukuran teks */
+}
+
+.navbar {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(5px);
+}
+
+.hero .container {
+  background-color: rgba(0, 0, 0, 0.313);
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.hero h2 {
+  font-size: 200%;
+  text-align: left;
+}
+
+/* Optional Card Customizations */
+.card-title {
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 0.95rem;
+}
+.running-text {
+  width: 100%;
+  overflow: hidden;
+  background-color: #212529; /* Tetap gelap agar pastel terlihat */
+  height: 80px;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+}
+
+.scroll-text {
+  display: inline-block;
+  animation: scroll-left 15s linear infinite, glow 2.5s ease-in-out infinite alternate;
+  font-weight: bold;
+  font-size: 4.0rem;
+  white-space: nowrap;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+.logo-coworking {
+    max-width: 500px;
+    height: auto;
+  }
+
+/* Animasi teks berjalan */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Glow dengan warna pastel segar */
+@keyframes glow {
+  0% {
+    text-shadow:
+      0 0 5px #e80000,  /* biru pastel */
+      0 0 8px #ea61f4,  /* orange pastel */
+      0 0 10px #ffb6b9; /* pink pastel */
+  }
+  100% {
+    text-shadow:
+      0 0 6px #bde0fe,  /* biru langit */
+      0 0 10px #caffbf, /* hijau muda */
+      0 0 12px #ffd6a5; /* kuning muda */
+  }
+}
+
+    .ukm-section {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+
+    .ukm-section h3 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .ukm-card {
+      background: white;
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .ukm-card img {
+      width: 150px;
+      height: 150px;
+      object-fit: contain;
+      margin: 20px;
+    }
+
+    .ukm-info {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .ukm-info h3 {
+      margin-top: 0;
+    }
+
+    .btn-detail {
+      display: inline-block;
+      padding: 8px 16px;
+      background-color: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      margin-top: 10px;
+    }
+
+    .btn-detail:hover {
+      background-color: #0056b3;
+    }
+
+    
